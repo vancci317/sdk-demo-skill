@@ -1,5 +1,5 @@
 ---
-name: sdk-demo-skill-main
+name: sdk-demo-skill-symlink
 description: SDK建设测试用合法单技能包，可直接上传。
 ---
 # sdk-demo-skill
